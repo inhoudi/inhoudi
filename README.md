@@ -1,16 +1,53 @@
-# 💫 About Me:
-🛡️ About Me<br><br>I'm a Cybersecurity student with a strong passion for security operations, threat intelligence, and hands-on security research.<br><br>🎓 Cybersecurity student<br>📜 Certified in Threat Intelligence<br>🔍 Experience with penetration testing and security assessments<br>🏠 Extensive hands-on experience building and managing home lab environments<br>🛡️ Knowledge of ISO 27001 and NIS/NIS2 security frameworks<br>📊 Experience working with Splunk for monitoring, analysis, and security investigations<br>⚙️ Built and configured my own Splunk environment from scratch<br>🔐 Developed a custom Password Strength Indicator project<br>🚀 Continuously learning and improving my skills in cybersecurity and defensive security
+👋 Hi, I'm Houdayfa
 
+🛡️ About Me
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Inhoudi&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Inhoudi&theme=shadow_red&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Inhoudi&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm a Cybersecurity student with a strong passion for security operations, threat intelligence, and hands-on security research.
 
----
-[![](https://komarev.com/ghpvc/?username=Inhoudi&icon=0&color=0)](https://visitcount.itsvg.in)
+🎓 Cybersecurity student
+📜 Certified in Threat Intelligence
+🔍 Experience with penetration testing and security assessments
+🏠 Extensive hands-on experience building and managing home lab environments
+🛡️ Knowledge of ISO 27001 and NIS/NIS2 security frameworks
+📊 Experience working with Splunk for monitoring, analysis, and security investigations
+⚙️ Built and configured my own Splunk environment from scratch
+🔐 Developed a custom Password Strength Indicator project
+🚀 Continuously learning and improving my skills in cybersecurity and defensive security
+🧰 Skills & Technologies
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Security
 
+Threat Intelligence
+Penetration Testing
+Vulnerability Assessment
+Security Monitoring
+Security Operations (SOC)
+Frameworks & Standards
+
+ISO 27001
+NIS / NIS2
+Risk Management
+Security Governance
+Tools
+
+Splunk
+Wireshark
+Nmap
+Burp Suite
+Linux
+Virtualization Platforms
+🔬 Home Lab Projects
+
+Built a complete home lab environment for cybersecurity testing and learning
+Deployed and configured a self-hosted Splunk SIEM environment
+Simulated attack and defense scenarios
+Conducted log analysis and threat hunting exercises
+Developed a Password Strength Indicator application
+🎯 Current Focus
+
+Threat Intelligence
+SIEM Engineering
+Detection Engineering
+Security Automation
+Blue Team Operations
+"Security is not a product, but a process."
